@@ -9,9 +9,9 @@
 
 ## 🎯 Current Focus & Active Projects
 <!-- CURRENT_PROJECTS:START -->
-- 🔭 I'm currently working on [spendwise](https://github.com/afzalimdad9/spendwise) - A full-stack personal finance management platform for tracking income and expenses, managing budgets, analyzing spending habits, and generating financial reports.
+- 🔭 I'm currently working on [kaamflow](https://github.com/afzalimdad9/kaamflow)
 - 🌱 I'm currently working with **HTML, JavaScript, TypeScript**
-- 👯 I'm looking to collaborate on [afzalimdad9](https://github.com/afzalimdad9/afzalimdad9)
+- 👯 I'm looking to collaborate on [spendwise](https://github.com/afzalimdad9/spendwise)
 <!-- CURRENT_PROJECTS:END -->
 
 ## 🚀 Recent Development Activity
@@ -28,26 +28,26 @@
 
 ## 🔥 Hot Repositories (Most Active)
 <!-- HOT_REPOS:START -->
+- 🔥 [kaamflow](https://github.com/afzalimdad9/kaamflow) - No description ⭐ 0 (Updated: 11/28/2026)
 - 🔥 [spendwise](https://github.com/afzalimdad9/spendwise) - A full-stack personal finance management platform for tracking income and expenses, managing budgets, analyzing spending habits, and generating financial reports. ⭐ 0 (Updated: 11/26/2026)
 - 🔥 [afzalimdad9](https://github.com/afzalimdad9/afzalimdad9) - Did you want to know something else about myself? please README. ⭐ 0 (Updated: 11/12/2026)
-- 🔥 [zenstream](https://github.com/afzalimdad9/zenstream) - No description ⭐ 0 (Updated: 10/21/2026)
 <!-- HOT_REPOS:END -->
 
 ## 💻 Tech Stack (Based on Recent Commits)
 <!-- DYNAMIC_TECH_STACK:START -->
 **Most Used Languages This Month:**
 
-HTML: 41.8% ████████░░░░░░░░░░░░
+HTML: 41.2% ████████░░░░░░░░░░░░
 
-JavaScript: 39.7% ████████░░░░░░░░░░░░
+JavaScript: 39.1% ████████░░░░░░░░░░░░
 
-TypeScript: 7.7% ██░░░░░░░░░░░░░░░░░░
+TypeScript: 9.0% ██░░░░░░░░░░░░░░░░░░
 
-Rich Text Format: 4.1% █░░░░░░░░░░░░░░░░░░░
+Rich Text Format: 4.0% █░░░░░░░░░░░░░░░░░░░
 
 CSS: 2.5% █░░░░░░░░░░░░░░░░░░░
 
-Solidity: 1.6% ░░░░░░░░░░░░░░░░░░░░
+Solidity: 1.5% ░░░░░░░░░░░░░░░░░░░░
 
 Rust: 1.5% ░░░░░░░░░░░░░░░░░░░░
 
@@ -64,15 +64,12 @@ C: 1.1% ░░░░░░░░░░░░░░░░░░░░
 
 ## 😄 Daily Dose of Humor
 <!-- JOKE:START -->
-Judge: "I sentence you to the maximum punishment..."
-Me (thinking): "Please be death, please be death..."
-Judge: "Learn Java!"
-Me: "Damn."
+Today I learned that changing random stuff until your program works is "hacky" and a "bad coding practice" but if you do it fast enough it's "Machine Learning" and pays 4x your current salary.
 <!-- JOKE:END -->
 
 ## 🎲 Suggested Dev Activity
 <!-- ACTIVITY:START -->
-Clean out your garage
+Volunteer and help out at a senior center
 <!-- ACTIVITY:END -->
 
 ## 💡 Quote of the Day
@@ -81,7 +78,7 @@ Clean out your garage
 
 ## 🌤️ Current Weather in Karachi
 <!-- WEATHER:START -->
-🌡️ 30°C, haze in Karachi 🇵🇰
+🌡️ 28°C, haze in Karachi 🇵🇰
 <!-- WEATHER:END -->
 
 ## 📈 GitHub Analytics
@@ -178,4 +175,4 @@ Clean out your garage
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
 </div>
 
-_Last updated: <!-- TIMESTAMP:START -->November 28, 2026 at 11:54 AM GMT+5<!-- TIMESTAMP:END -->_
+_Last updated: <!-- TIMESTAMP:START -->November 29, 2026 at 11:19 AM GMT+5<!-- TIMESTAMP:END -->_
